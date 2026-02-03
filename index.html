@@ -192,6 +192,8 @@
             .kit-name { font-size: 15px; }
             .kit-comp { font-size: 12px; }
 
+            .cajita-tiers { grid-template-columns: 1fr !important; gap: 12px !important; }
+            .cajita-tiers > div { transform: none !important; }
             .pricing-section { margin-top: 12px; }
             .pricing-row { grid-template-columns: 1fr 1fr; gap: 6px; padding: 14px 16px; }
             .pricing-row-header { display: none; }
@@ -334,7 +336,7 @@
                 </div>
                 <div class="pain-card" style="text-align: center; border: 2px solid #A42325;">
                     <div class="pain-icon" style="font-size: 24px; background: #FEE2E2;">&#127873;</div>
-                    <div class="pain-text"><strong>Lanzar &ldquo;Arma tu Cajita Bites&rdquo;.</strong> El cliente elige su mezcla, m&iacute;nimo 6 unidades. Precio fijo por unidad: $16,000. Margen promedio ~48%.</div>
+                    <div class="pain-text"><strong>Lanzar &ldquo;Arma tu Cajita Bites&rdquo;.</strong> El cliente elige su mezcla, m&iacute;nimo 6 unidades. Descuento por volumen: m&aacute;s lleva, menos paga por unidad.</div>
                 </div>
             </div>
             <p style="margin-top: 30px; font-size: 16px; font-weight: 600; color: #A42325; text-align: center;">Mismos productos, mismos formatos, mejores m&aacute;rgenes + un producto nuevo</p>
@@ -454,19 +456,33 @@
                     <span class="pricing-saving">+$29,760</span>
                 </div>
             </div>
-            <div style="margin-top: 20px; background: #fff; border: 2px solid #A42325; border-radius: 20px; padding: 24px 32px; max-width: 960px; width: 100%; display: flex; align-items: center; gap: 28px; box-shadow: 0 4px 12px rgba(164,35,37,0.08);">
-                <div style="font-size: 48px; flex-shrink: 0;">&#127873;</div>
-                <div style="flex: 1;">
-                    <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #A42325; margin-bottom: 4px;">Nuevo producto</div>
-                    <div style="font-size: 22px; font-weight: 900; color: #0D1B2A; letter-spacing: -0.5px;">Arma tu Cajita Bites</div>
-                    <div style="font-size: 14px; color: #6b7280; margin-top: 6px; line-height: 1.5;">El cliente elige su mezcla favorita. M&iacute;nimo 6 unidades de cualquier producto.</div>
+            <div style="margin-top: 16px; max-width: 960px; width: 100%;">
+                <div style="font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #A42325; margin-bottom: 12px;">&#x25B6; Arma tu Cajita Bites &mdash; Nuevo producto</div>
+                <div class="cajita-tiers" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+                    <div style="background: #fff; border-radius: 20px; padding: 24px 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04); display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                        <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #A42325;">6 &ndash; 9 unidades</div>
+                        <div style="font-size: 36px; font-weight: 900; color: #0D1B2A; letter-spacing: -1.5px;">$13,900</div>
+                        <div style="font-size: 13px; font-weight: 600; color: #9ca3af;">/unidad</div>
+                        <div style="font-size: 13px; color: #6b7280; margin-top: 4px;">Desde <strong>$83,400</strong></div>
+                        <div style="display: inline-block; padding: 3px 12px; border-radius: 50px; font-size: 11px; font-weight: 700; background: #DCFCE7; color: #166534;">~44% margen</div>
+                    </div>
+                    <div style="background: #fff; border: 2px solid #A42325; border-radius: 20px; padding: 24px 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 30px rgba(164,35,37,0.12); transform: scale(1.04); display: flex; flex-direction: column; align-items: center; gap: 8px; position: relative;">
+                        <div style="position: absolute; top: -12px; background: #A42325; color: #fff; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 4px 16px; border-radius: 50px;">Mejor valor</div>
+                        <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #A42325;">10 &ndash; 15 unidades</div>
+                        <div style="font-size: 36px; font-weight: 900; color: #0D1B2A; letter-spacing: -1.5px;">$12,500</div>
+                        <div style="font-size: 13px; font-weight: 600; color: #9ca3af;">/unidad</div>
+                        <div style="font-size: 13px; color: #6b7280; margin-top: 4px;">Desde <strong>$125,000</strong></div>
+                        <div style="display: inline-block; padding: 3px 12px; border-radius: 50px; font-size: 11px; font-weight: 700; background: #DCFCE7; color: #166534;">~39% margen</div>
+                    </div>
+                    <div style="background: #fff; border-radius: 20px; padding: 24px 20px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04); display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                        <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #A42325;">16+ unidades</div>
+                        <div style="font-size: 36px; font-weight: 900; color: #0D1B2A; letter-spacing: -1.5px;">$11,500</div>
+                        <div style="font-size: 13px; font-weight: 600; color: #9ca3af;">/unidad</div>
+                        <div style="font-size: 13px; color: #6b7280; margin-top: 4px;">Desde <strong>$184,000</strong></div>
+                        <div style="display: inline-block; padding: 3px 12px; border-radius: 50px; font-size: 11px; font-weight: 700; background: #DCFCE7; color: #166534;">~34% margen</div>
+                    </div>
                 </div>
-                <div style="text-align: center; flex-shrink: 0;">
-                    <div style="font-size: 32px; font-weight: 900; color: #0D1B2A; letter-spacing: -1px;">$16,000</div>
-                    <div style="font-size: 13px; color: #6b7280; font-weight: 600;">/unidad</div>
-                    <div style="font-size: 12px; color: #9ca3af; margin-top: 4px;">M&iacute;n. $96,000 (6 uds)</div>
-                    <div style="margin-top: 6px; display: inline-block; padding: 3px 12px; border-radius: 50px; font-size: 12px; font-weight: 700; background: #DCFCE7; color: #166534;">~48% margen prom.</div>
-                </div>
+                <p style="margin-top: 10px; font-size: 12px; color: #9ca3af; text-align: center;">El cliente arma su mezcla favorita &middot; M&aacute;rgenes calculados sobre costo promedio ($6,960/ud) &middot; Ticket alto = mejor ROAS en pauta</p>
             </div>
         </div>
 
